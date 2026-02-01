@@ -1,0 +1,5 @@
+venv
+__pychache__
+__init__.py
+books.db
+*.db
